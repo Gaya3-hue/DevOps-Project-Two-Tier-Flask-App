@@ -1,1 +1,18 @@
+# Python & Flask
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+instance/
+
+# Environment variables & secrets
+.env
+*.pem
+*.key
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
 
